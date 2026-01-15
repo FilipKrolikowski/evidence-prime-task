@@ -1,0 +1,25 @@
+$font-color: #1d167c;
+
+.runes-list {
+  h3 {
+    text-align: center;
+    color: $font-color;
+  }
+  .runes-container {
+    padding: 50px;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    .runes-col {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      color: $font-color;
+      margin: 0 20px;
+      .rune-number {
+        margin-top: 20px;
+      }
+    }
+  }
+}
